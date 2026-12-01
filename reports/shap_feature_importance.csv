@@ -1,0 +1,51 @@
+Feature,Mean Absolute SHAP
+tenure,0.41784864466545046
+MonthlyCharges,0.2535631418668877
+Contract_Month-to-month,0.23197687748385584
+InternetService_Fiber optic,0.14749514788482357
+Contract_Two year,0.14699908568758288
+TenureGroup_0-6 Months,0.13275410078771493
+OnlineSecurity_No,0.11515140972266044
+PaymentMethod_Electronic check,0.10633226721361841
+TechSupport_No,0.10514104534116922
+InternetService_DSL,0.10464752654561447
+TotalCharges,0.10273761969083185
+PaperlessBilling_No,0.07923729593381694
+PaperlessBilling_Yes,0.07922824289275784
+MultipleLines_No,0.06754344563373572
+OnlineSecurity_Yes,0.0660159884924009
+OnlineBackup_No,0.05863104893885159
+TechSupport_Yes,0.058089539671346696
+StreamingTV_Yes,0.053952981360738145
+StreamingMovies_Yes,0.053821875033915646
+SeniorCitizen,0.05172127536697965
+TenureGroup_25-48 Months,0.045580511792636065
+Dependents_Yes,0.04062431485688464
+Dependents_No,0.04061686729291742
+TenureGroup_13-24 Months,0.03779953270084841
+DeviceProtection_No,0.03563635027105614
+PaymentMethod_Credit card (automatic),0.034669002364703515
+MultipleLines_Yes,0.03392213412947449
+PaymentMethod_Bank transfer (automatic),0.031623065285167326
+StreamingTV_No internet service,0.026727117018420087
+StreamingMovies_No internet service,0.026727117018420087
+DeviceProtection_No internet service,0.026727117018420087
+OnlineBackup_No internet service,0.026727117018420087
+OnlineSecurity_No internet service,0.026727117018420087
+InternetService_No,0.026727117018420087
+TechSupport_No internet service,0.026727117018420087
+Contract_One year,0.02509387057348019
+PaymentMethod_Mailed check,0.02485179989420623
+TenureGroup_49-72 Months,0.02386965032222947
+StreamingMovies_No,0.021908748804675773
+OnlineBackup_Yes,0.0214890505864728
+StreamingTV_No,0.01950014342851129
+PhoneService_Yes,0.010250731795223011
+MultipleLines_No phone service,0.010247909760158191
+PhoneService_No,0.010247909760158191
+Partner_Yes,0.007194862460285942
+Partner_No,0.007185919692025758
+TenureGroup_7-12 Months,0.006242341761944731
+gender_Female,0.005787215092368487
+gender_Male,0.005778303153062862
+DeviceProtection_Yes,0.0008501320382252257
