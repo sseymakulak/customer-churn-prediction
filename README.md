@@ -1,22 +1,17 @@
 # 📊 Müşteri Kaybı Tahmini | Customer Churn Prediction
-> **📓 Kaggle Notebook:** [Customer Churn Prediction – Kaggle Notebook](https://www.kaggle.com/code/seymakulak/customer-churn-prediction)
 
->
-> Bu GitHub projesi, Kaggle Notebook üzerinde gerçekleştirilen müşteri kaybı analizi ve makine öğrenmesi çalışmalarının modüler, yeniden kullanılabilir ve test edilebilir bir Python proje yapısına dönüştürülmesiyle oluşturulmuştur. Veri analizi, model eğitimi, değerlendirme ve SHAP tabanlı model açıklanabilirliği çalışmaları ayrı bileşenler hâlinde yapılandırılmıştır.
-\<p align="center">
-&#x20; \<strong>Makine Öğrenmesi · Veri Bilimi · Açıklanabilir Yapay Zekâ\</strong>
-\</p>
+**📓 Kaggle Notebook:** [Customer Churn Prediction – Kaggle Notebook](https://www.kaggle.com/code/seymakulak/customer-churn-prediction)
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.10-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10-blue?logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Scikit--learn-Machine%20Learning-orange?logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-orange?logo=scikitlearn\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/SHAP-Explainable%20AI-purple](https://img.shields.io/badge/SHAP-Explainable%20AI-purple)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-success](https://img.shields.io/badge/Status-Completed-success)" />
-\</p>
+Bu GitHub projesi, Kaggle Notebook üzerinde gerçekleştirilen müşteri kaybı analizi ve makine öğrenmesi çalışmalarının modüler, yeniden kullanılabilir ve test edilebilir bir Python proje yapısına dönüştürülmesiyle oluşturulmuştur. Veri analizi, model eğitimi, değerlendirme ve SHAP tabanlı model açıklanabilirliği çalışmaları ayrı bileşenler hâlinde yapılandırılmıştır.
 
-\<p align="center">
-&#x20; \<em>Telekomünikasyon müşterilerinin hizmetten ayrılma olasılığını tahmin eden, uçtan uca bir makine öğrenmesi projesi.\</em>
-\</p>
+![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-orange?logo=scikitlearn&logoColor=white)
+![SHAP](https://img.shields.io/badge/SHAP-Explainable%20AI-purple)
+![Status](https://img.shields.io/badge/Status-Completed-success)
+
+*Telekomünikasyon müşterilerinin hizmetten ayrılma olasılığını tahmin eden, uçtan uca bir makine öğrenmesi projesi.*
+
+---
 
 ---
 
